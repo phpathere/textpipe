@@ -23,7 +23,7 @@
     "release": "npm run clean && npm run check && npm run test:coverage && node scripts/build-cross-device-test.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/plus-jakarta-sans": "5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "5.3.1",
     "preact": "10.29.8"
   },
   "devDependencies": {
